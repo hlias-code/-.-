@@ -28,7 +28,7 @@ include "includes/header.php";
             <li>Κυριακή: Κλειστά</li>
         </ul>
         <h3>Διεύθυνση</h3>
-        <p>Πλατεία Γεωργίου 1, Πάτρα</p>
+        <p>Jumbo Πάτρας</p>
     </div>
     <div class="box">
         <img src="pictures/library.svg" alt="Η Δημοτική Βιβλιοθήκη">
